@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UniSource Media Works | Signage makers in Hyderabad</title>
+<meta name="description" content="LED signs, pylons, metal and acrylic letters, hospital and parking signage, exhibition stalls, glass film and large format printing. Made in-house in Hyderabad.">
+<meta name="theme-color" content="#21145f">
+<link rel="canonical" href="https://unisourcemediaworks.com/">
+<meta property="og:title" content="UniSource Media Works, signage makers in Hyderabad">
+<meta property="og:description" content="Try your name as a sign, then send us the brief.">
+<meta property="og:image" content="https://unisourcemediaworks.com/images/pylon-avsar.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23e1251b'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Marcellus&family=Pacifico&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Uni Source Media Works Pvt Ltd","url":"https://unisourcemediaworks.com/","telephone":["+919704711981","+919640500012"],"email":"info@unisourcemediaworks.com","address":{"@type":"PostalAddress","streetAddress":"Naveen Nagar Colony, Road No 1, Banjara Hills","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500034","addressCountry":"IN"}}
+</script>
+<style>
+/* VOICE occasion, a trade landing page
+   IDEA the shopfront at night: your own name as the sign above the door
+   PICTURE full-bleed shopfront, drawn to scale in feet, with live sign letters
+   COLOUR UniSource violet and target red from the logo, on white
+   TYPE Archivo wide + Archivo
+   LAYOUT title across top, scene beneath, controls under it; phone the same, stacked */
+:root{color-scheme:light;--violet:#21145f;--mid:#3a2899;--pale:#eeebfa;--red:#e1251b;--ink:#170f3d;--soft:#544c78}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:800;font-stretch:118%;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(32px,3.9vw,56px)}
+h2{font-size:clamp(30px,3.8vw,50px)}
+h3{font-size:22px;font-weight:700;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dark :focus-visible,.top :focus-visible{outline-color:#fff}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px,(100vw - 1240px)/2)}
+.wrap{max-width:1240px;margin:auto}
+.dark{background:var(--violet);color:#fff}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:20;background:#fff;padding:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--red);color:#fff;font:700 17px/1.2 Archivo,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b91810}
+.btn.alt{background:#fff;color:var(--violet)}
+.btn.alt:hover{background:var(--pale)}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #ddd8f0}
+.top .wrap{display:flex;align-items:center;gap:26px;padding:10px max(5vw,16px,(100vw - 1240px)/2);max-width:none}
+.top img{width:170px;height:auto}
+.top nav{display:flex;gap:24px;margin-left:auto}
+.top nav a{text-decoration:none;font-weight:600;padding:10px 0}
+.top nav a:hover{color:var(--red)}
+.top .btn{min-height:44px;white-space:nowrap}
+.intro{display:grid;grid-template-columns:1.5fr 1fr;gap:20px 56px;align-items:end;padding:24px max(5vw,16px,(100vw - 1240px)/2) 28px}
+.intro p{max-width:46ch;color:#dcd6f7}
+/* scene: every length is in feet, 1ft = --ft */
+.scene{--ft:32px;position:relative;height:calc(var(--ft)*14);overflow:hidden;background:#2d1f7c;transition:background .5s}
+.scene::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#0003 0 2px,transparent 2px calc(var(--ft)*4)),repeating-linear-gradient(0deg,#0003 0 2px,transparent 2px calc(var(--ft)*3.5))}
+.scene.day{background:#b9b0dd}
+.shop{position:absolute;left:50%;bottom:0;width:calc(var(--ft)*60);height:calc(var(--ft)*9);transform:translateX(-50%)}
+.shade{position:absolute;inset:0;background:linear-gradient(#0d063866,transparent 45%,#0d063855);transition:opacity .5s;pointer-events:none}
+.day .shade{opacity:0}
+.sign{position:absolute;left:50%;top:calc(var(--ft)*2.7);transform:translate(-50%,-50%);white-space:pre;line-height:1.25;font-weight:800}
+.sign span{display:block;padding:0 .08em}
+.sign .back{position:absolute;inset:0;color:var(--edge)}
+.sign .face{position:relative;background:var(--face);-webkit-background-clip:text;background-clip:text;color:transparent}
+.panel{background:#fff;border-bottom:1px solid #ddd8f0;padding:22px max(5vw,16px,(100vw - 1240px)/2) 26px}
+.panel .wrap{display:grid;grid-template-columns:1.15fr 1.5fr 1.1fr 1fr;gap:18px 30px;align-items:start}
+.panel legend,.panel label.t,.form label{display:block;font-size:15px;font-weight:700;margin-bottom:7px;padding:0}
+input[type=text],textarea,select{width:100%;min-height:46px;padding:10px 12px;border:2px solid #8a80b8;border-radius:6px;background:#fff;color:var(--ink);font:16px/1.4 Archivo,sans-serif}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts span{display:flex;align-items:center;gap:7px;min-height:44px;padding:6px 12px;border:2px solid #c9c2e6;border-radius:6px;font-size:15px;font-weight:600}
+.opts i{width:17px;height:17px;border-radius:50%;border:1px solid #0004}
+.opts label:hover span{border-color:var(--mid)}
+.opts :checked+span{border-color:var(--violet);background:var(--violet);color:#fff}
+.opts :focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.opts :disabled+span{opacity:.42}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--red)}
+.panel .sub{margin-top:12px}
+.spec{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between;border-top:1px solid #ddd8f0;padding-top:18px}
+.spec p{flex:1 1 340px;max-width:75ch}
+.spec small{display:block;color:var(--soft);font-size:14px}
+.head{display:grid;grid-template-columns:1.3fr 1fr;gap:16px 56px;align-items:end;margin-bottom:44px}
+.head p{max-width:52ch}
+.job{display:grid;gap:18px;margin-top:60px}
+.job header{display:flex;flex-wrap:wrap;gap:6px 40px;justify-content:space-between;align-items:baseline}
+.job header p{max-width:62ch;color:#dcd6f7}
+.pics{display:grid;gap:12px;align-items:start}
+.pics button{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;font-size:15px;text-align:left;cursor:zoom-in}
+.pics img{width:100%;object-fit:cover;border-radius:4px}
+.pics button:hover img{filter:brightness(1.12)}
+.pics span{display:block;padding-top:7px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.three img{aspect-ratio:3/4}
+.park img{aspect-ratio:4/5}
+.five{grid-template-columns:repeat(6,minmax(0,1fr))}
+.five button{grid-column:span 2}
+.five button:nth-child(-n+2){grid-column:span 3}
+.five img{aspect-ratio:4/3}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.two img{aspect-ratio:4/3}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.list li,.list article{border-top:2px solid var(--violet);padding:20px 0 34px}
+.list p{margin:8px 0 10px;color:var(--soft);max-width:58ch}
+.list ul,.media ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.list li,.media li{border:0;padding:4px 10px;background:var(--pale);border-radius:4px;font-size:15px}
+.red{background:var(--red);color:#fff}
+.media{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px}
+.media h3{margin-bottom:12px}
+.media li{background:#fff;color:var(--ink)}
+.why{display:grid;grid-template-columns:1fr 1.3fr;gap:40px 72px}
+.why dl div{border-top:1px solid #c9c2e6;padding:16px 0;display:grid;grid-template-columns:13em 1fr;gap:4px 24px}
+.why dt{font-weight:700}
+.why dd{color:var(--soft)}
+.why .lead{margin-top:18px;max-width:46ch}
+.logos{padding-bottom:clamp(52px,7vw,104px)}
+.logos header{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:0 max(5vw,16px,(100vw - 1240px)/2) 26px;padding-top:34px;border-top:2px solid var(--violet)}
+.logos h2{font-size:clamp(26px,3vw,38px)}
+.logos button{min-height:44px;padding:6px 16px;border:2px solid #c9c2e6;border-radius:6px;background:#fff;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.logos button:hover{border-color:var(--mid)}
+.rail{overflow:hidden}
+.track{display:flex;width:max-content;animation:slide 72s linear infinite}
+.track ul{display:flex;flex:none;list-style:none}
+.track li{flex:none;width:clamp(180px,20vw,240px);margin-right:clamp(32px,5vw,72px)}
+.track img{width:100%;height:auto;aspect-ratio:2/1;object-fit:contain}
+.rail:hover .track,.paused .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:48px 72px}
+.contact .tel{display:block;font-size:clamp(28px,3.4vw,42px);font-weight:800;font-stretch:118%;line-height:1.3;text-decoration:none;white-space:nowrap}
+.contact .tel:hover{text-decoration:underline}
+.contact address{font-style:normal;margin-top:22px;line-height:1.7}
+.form{background:#fff;color:var(--ink);padding:clamp(18px,3vw,34px);border-radius:8px;display:grid;gap:16px}
+.form .row{display:flex;flex-wrap:wrap;gap:10px}
+.form .row .btn{flex:1 1 190px}
+.form .btn.alt{box-shadow:inset 0 0 0 2px var(--violet)}
+.form :focus-visible{outline-color:var(--red)}
+.form small{color:var(--soft);font-size:14px}
+footer{background:#150b45;color:#dcd6f7;padding:26px max(5vw,16px,(100vw - 1240px)/2) 34px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+dialog{max-width:96vw;max-height:96vh;padding:0;border:0;background:#0b0528;color:#fff;border-radius:6px}
+dialog::backdrop{background:#0b0528e6}
+dialog img{max-width:94vw;max-height:82vh;width:auto;margin:auto}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:8px 14px}
+@media(max-width:1020px){
+.panel .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+.top nav{display:none}
+.top .btn{margin-left:auto}
+.why dl div{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+body{font-size:16px}
+.intro,.head,.list,.why,.contact,.media{grid-template-columns:minmax(0,1fr)}
+.intro{padding-block:22px 20px;gap:12px}
+.panel .wrap{grid-template-columns:minmax(0,1fr)}
+.top img{width:140px}
+.three{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.three button{flex:0 0 74%;scroll-snap-align:start}
+.five button,.five button:nth-child(-n+2){grid-column:span 3}
+.five button:first-child{grid-column:1/-1}
+}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.rail{overflow-x:auto}#pause,.track ul+ul{display:none}html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a href="#main" aria-label="UniSource Media Works, home"><img src="images/logo.webp" width="290" height="68" alt="UniSource Media Works"></a>
+<nav aria-label="Main"><a href="#work">Our work</a><a href="#make">What we make</a><a href="#print">Printing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+919704711981">Call 97047 11981</a>
+</div></header>
+
+<main id="main">
+<section class="dark intro">
+<h1>One stop for all your signage in Hyderabad</h1>
+<p>We design, make and install signs in our own fabrication unit. Type your name below and see it above the door.</p>
+</section>
+
+<div class="scene" id="scene" role="img" aria-label="Preview of your sign on a shopfront">
+<svg class="shop" viewBox="0 0 60 9" aria-hidden="true">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffe9b8"/><stop offset="1" stop-color="#ffc56e"/></linearGradient>
+<g id="w"><rect width="7" height="6.4" fill="#150b45"/><rect x=".2" y=".2" width="6.6" height="6" fill="url(#g)"/><path d="M.2 4.9h6.6v1.3H.2z" fill="#c97f35"/></g></defs>
+<path d="M0 8h60v1H0z" fill="#120a3a"/><path d="M0 8h60v.18H0z" fill="#6a5bb8"/>
+<path d="M17 .9h26v.6H17z" fill="#e1251b"/><path d="M17 1.5h26v.22H17z" fill="#8f120b"/>
+<use href="#w" x="18" y="1.6"/><use href="#w" x="35" y="1.6"/>
+<path d="M25.6 1.6h8.8V8h-8.8z" fill="#150b45"/><path d="M25.9 1.9h4v6.1h-4zM30.1 1.9h4v6.1h-4z" fill="#ffd993"/><path d="M29.4 4.4h.2v1.6h-.2zM30.4 4.4h.2v1.6h-.2z" fill="#150b45"/>
+<g fill="#7b4420"><path d="M19.4 4.9h1.3l.3 1.6h-1.9zM36.4 4.9h1.3l.3 1.6h-1.9z"/></g>
+<g fill="#2f6b4a"><path d="M20 5c-1.5-.8-1.2-2-.9-2.4.7.6.9 1.2.9 2 0-1 .5-1.8 1.2-2.1.2.9-.2 2-1.2 2.5zM37 5c-1.5-.8-1.2-2-.9-2.4.7.6.9 1.2.9 2 0-1 .5-1.8 1.2-2.1.2.9-.2 2-1.2 2.5z"/></g>
+<path d="M22 2h.06v1.1H22zM40 2h.06v1.1H40z" fill="#150b45"/><path d="M21.4 3.6a.63.6 0 0 1 1.26 0zM39.4 3.6a.63.6 0 0 1 1.26 0z" fill="#3a2899"/>
+<g fill="#2a1a6e"><circle cx="33" cy="3.05" r=".4"/><path d="M32.4 3.6q.6-.3 1.2 0l.25 2.1-.35.1-.1 2.4h-.35L33 6l-.1 2.2h-.35l-.1-2.4-.3-.1z"/></g>
+</svg>
+<div class="shade"></div>
+<div class="sign" id="sign"><span class="back"></span><span class="face"></span></div>
+</div>
+
+<form class="panel" id="maker" onsubmit="return false"><div class="wrap">
+<div><label class="t" for="name">Name on the sign</label><input type="text" id="name" maxlength="22" value="UniSource" autocomplete="organization">
+<fieldset class="sub"><legend>Lettering</legend><div class="opts" id="font"></div></fieldset></div>
+<fieldset><legend>Material</legend><div class="opts" id="mat"></div></fieldset>
+<fieldset><legend>Lighting</legend><div class="opts" id="light"></div></fieldset>
+<div><label class="t" for="size">Letter height: <output id="sizeOut"></output></label><input type="range" id="size" min="8" max="36" step="1" value="30">
+<fieldset class="sub"><legend>Time of day</legend><div class="opts" id="time"></div></fieldset></div>
+<div class="spec"><p><span id="spec" aria-live="polite"></span><small>A drawing to help you choose. We confirm sizes and finish after seeing your site.</small></p><a class="btn" id="use" href="#contact">Get a quote for this sign</a></div>
+</div></form>
+
+<section class="band dark" id="work"><div class="wrap">
+<div class="head"><h2>Signs we have put up</h2><p>Real jobs, photographed on site. Select any photo to see it larger.</p></div>
+<div class="job" style="margin-top:0"><header><h3>Pylon signs</h3><p>Ground-level towers that announce you before people reach the gate.</p></header>
+<div class="pics three" data-p="pylon-avsar|Shubh Avsar, lit at night;pylon-siesta|Siesta Hi-Tech hotel, shared pylon;pylon-lic|LIC pylon"></div></div>
+<div class="job"><header><h3>Exhibition stalls</h3><p>Designed, built and lit for the show floor, with branded counters and backlit panels.</p></header>
+<div class="pics five" data-p="stall-phoenix|Phoenix and Golf Edge;stall-halcyon|Phoenix and Halcyon;stall-hiranandani|House of Hiranandani, during fit-out;stall-accurate|Accurate Green Meadows;stall-phoenix-front|Phoenix, front view"></div></div>
+<div class="job"><header><h3>Parking LED signs</h3><p>Bay numbers and arrows that stay readable in a dark basement.</p></header>
+<div class="pics three park" data-p="parking-bay-c|Bay C, two-way direction sign;parking-bay-b|Bay B markers along the aisle;parking-aisle|Signs hung down a full aisle"></div></div>
+<div class="job"><header><h3>3M frosted film and wall graphics</h3><p>Privacy and colour on office glass, without new walls.</p></header>
+<div class="pics two" data-p="film-pattern|Frosted bands with a printed pattern;film-office|Frosted film on office cabins"></div></div>
+</div></section>
+
+<section class="band" id="make"><div class="wrap">
+<div class="head"><h2>What we make</h2><p>From one name board to bulk orders across many branches.</p></div>
+<div class="list">
+<article><h3>Corporate signage</h3><p>Building signs, reception and lobby signs, event backdrops and metal letters with sharp corners and smooth, straight edges.</p><ul><li>ACP with acrylic</li><li>MS</li><li>Stainless steel</li><li>Titanium</li><li>Aluminium</li><li>Brass</li><li>Acrylic</li><li>PVC sun board</li></ul></article>
+<article><h3>Hospital signage</h3><p>Complete sign systems in metal, acrylic or the material you choose, with lettering that is easy to read.</p><ul><li>Doctors list boards</li><li>Doctor name boards</li><li>Badges</li><li>Direction signs</li><li>Floor signs</li><li>Desk, door and wall signs</li></ul></article>
+<article><h3>Outdoor signs</h3><p>We help you choose the material, product and finish that suit your site and budget.</p><ul><li>Pylons</li><li>Direction boards</li><li>Sign boards</li><li>Glow signs</li><li>LED signs</li><li>Neon sign boards</li></ul></article>
+<article><h3>Vehicle branding</h3><p>Full-colour vinyl wraps for a whole fleet, or a single bumper sticker for your own car.</p><ul><li>Fleet</li><li>Truck</li><li>Bus</li><li>Van</li><li>Car</li><li>Bike</li><li>Magnetic signs</li><li>Bumper stickers</li></ul></article>
+<article><h3>Promotion and retail display</h3><p>Everything for a launch, a store counter or a street campaign.</p><ul><li>Roll-up banner stands</li><li>Promo stands</li><li>Brochure stands</li><li>Branded umbrellas</li><li>POP retail displays</li><li>Illuminated and rotating boxes</li><li>Demo tents</li><li>Queue stands</li></ul></article>
+<article><h3>Wall graphics and gifts</h3><p>Vinyl graphics for offices and homes, from a small border to a full-wall mural. We also supply gift articles.</p><ul><li>Wall decals</li><li>Cut vinyl lettering</li><li>Printed murals</li><li>Installation</li><li>Gift articles</li></ul></article>
+</div></div></section>
+
+<section class="band red" id="print"><div class="wrap">
+<div class="head"><h2>Large format printing, in bulk and on time</h2><p>Our own machines and operators work in a centrally air-conditioned room that keeps dust off your prints.</p></div>
+<div class="media">
+<div><h3>Flex and vinyl</h3><ul><li>Backlit flex</li><li>Frontlit flex</li><li>Vinyl</li><li>One way vision</li></ul></div>
+<div><h3>Eco solvent</h3><ul><li>Backlit flex</li><li>Frontlit flex</li><li>Clear</li><li>One way vision</li></ul></div>
+<div><h3>Inkjet</h3><ul><li>Photo glossy, self-adhesive</li><li>Photo glossy, non-adhesive</li><li>Translit</li><li>Canvas</li><li>Clear</li><li>Metallic silver</li></ul></div>
+</div></div></section>
+
+<section class="band" id="about" style="padding-bottom:56px"><div class="wrap">
+<div class="why"><div><h2>Made by us, start to finish</h2><p class="lead">UniSource Media Works was founded by a team of business professionals from different fields. We work to your deadline and within your budget, and we give impartial advice as an independent supplier.</p></div>
+<dl><div><dt>Own manufacturing</dt><dd>Our own fabrication setup in the heart of Hyderabad.</dd></div>
+<div><dt>Manufacturer's prices</dt><dd>You buy directly from the people who make it.</dd></div>
+<div><dt>Custom work</dt><dd>Each sign is designed around your brand and your site.</dd></div>
+<div><dt>Bulk orders</dt><dd>Large quantities handled with our own equipment.</dd></div>
+<div><dt>On-time delivery</dt><dd>We plan the work around your date.</dd></div></dl></div>
+</div></section>
+<section class="logos" aria-labelledby="cust"><header><h2 id="cust">Our customers</h2><button type="button" id="pause" aria-pressed="false">Pause</button></header>
+<div class="rail"><div class="track"><ul><li><img src="images/client-gmr.webp" alt="GMR" width="200" height="100"></li><li><img src="images/client-novotel.webp" alt="Novotel Hotels" width="200" height="100"></li><li><img src="images/client-aparna.webp" alt="Aparna" width="200" height="100"></li><li><img src="images/client-heritage.webp" alt="Heritage" width="200" height="100"></li><li><img src="images/client-novartis.webp" alt="Novartis" width="200" height="100"></li><li><img src="images/client-bata.webp" alt="Bata" width="200" height="100"></li><li><img src="images/client-tvs-tyres.webp" alt="TVS Tyres" width="200" height="100"></li><li><img src="images/client-sunshine.webp" alt="Sunshine Hospitals" width="200" height="100"></li></ul></div></div></section>
+
+<section class="band dark" id="contact"><div class="wrap contact">
+<div><h2>Tell us what you need</h2><p style="margin:16px 0 26px;max-width:44ch">Call, or send a few details and we will get back to you.</p>
+<a class="tel" href="tel:+919704711981">97047 11981</a><a class="tel" href="tel:+919640500012">96405 00012</a>
+<address><strong>Uni Source Media Works Pvt Ltd</strong><br>Naveen Nagar Colony, Road No 1<br>Banjara Hills, Hyderabad 500034<br><a href="mailto:info@unisourcemediaworks.com">info@unisourcemediaworks.com</a><br><a href="https://www.google.com/maps/search/?api=1&query=Naveen+Nagar+Colony+Road+No+1+Banjara+Hills+Hyderabad+500034" target="_blank" rel="noopener">Find the area on Google Maps</a></address></div>
+<form class="form" id="quote">
+<div><label for="who">Your name</label><input type="text" id="who" autocomplete="name" required></div>
+<div><label for="what">What do you need?</label><select id="what"><option>Shop or office sign</option><option>Pylon sign</option><option>Hospital signage</option><option>Parking LED signs</option><option>Exhibition stall</option><option>Glass film or wall graphics</option><option>Vehicle branding</option><option>Large format printing</option><option>Promotional material</option><option>Gift articles</option></select></div>
+<div><label for="msg">Details</label><textarea id="msg" rows="5" required placeholder="Size, quantity, location and the date you need it"></textarea></div>
+<div class="row"><button class="btn" value="wa">Send on WhatsApp</button><button class="btn alt" value="mail">Send by email</button></div>
+<small>This opens WhatsApp or your email app with the message ready. Nothing is stored on this website.</small>
+</form></div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Uni Source Media Works Pvt Ltd</span><span>Signage, stalls and printing in Hyderabad</span></div></footer>
+<dialog id="box" aria-label="Photo"><img alt=""><div><span></span><button class="btn alt" autofocus>Close</button></div></dialog>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const metal=(a,b,c)=>`linear-gradient(170deg,${a} 18%,${b} 46%,${c} 52%,${a} 82%)`;
+const MAT={
+ white:{n:'White acrylic',f:'#fff',e:'#a9a3c4',g:'#fff'},
+ red:{n:'Red acrylic',f:'#ff3426',e:'#8f120b',g:'#ff5a48'},
+ yellow:{n:'Yellow acrylic',f:'#ffd21f',e:'#a37a00',g:'#ffd84a'},
+ steel:{n:'Stainless steel',f:metal('#c4cad3','#fff','#8c94a1'),e:'#59606c',g:'#fff',m:1},
+ brass:{n:'Brass',f:metal('#cf9f45','#ffe9a8','#95691e'),e:'#63430f',g:'#ffe2a0',m:1},
+ titanium:{n:'Titanium',f:metal('#e0b65c','#fff3c9','#b9873a'),e:'#73501a',g:'#ffe2a0',m:1}};
+const LIGHT={front:{n:'Front-lit'},halo:{n:'Halo-lit'},none:{n:'Unlit'}};
+const FONT={block:{n:'Block',c:'800 100px Archivo, sans-serif'},classic:{n:'Classic',c:'400 100px Marcellus, serif'},script:{n:'Script',c:'400 100px Pacifico, cursive'}};
+const TIME={night:{n:'Night'},day:{n:'Day'}};
+const st={font:'block',mat:'white',light:'front',time:'night'};
+const group=(id,set)=>{$('#'+id).innerHTML=Object.entries(set).map(([k,o])=>`<label><input type="radio" name="${id}" id="${id}-${k}" value="${k}"${st[id]===k?' checked':''}><span>${o.f?`<i style="background:${o.f}"></i>`:''}${o.n}</span></label>`).join('');
+ $('#'+id).addEventListener('change',e=>{st[id]=e.target.value;draw()})};
+group('font',FONT);group('mat',MAT);group('light',LIGHT);group('time',TIME);
+const ctx=document.createElement('canvas').getContext('2d');
+let brief='';
+const feet=v=>{const t=Math.round(v*12),f=Math.floor(t/12),i=t%12;return (f?f+' ft ':'')+(i||!f?i+' in':'')};
+const draw=()=>{
+ const sc=$('#scene'),W=sc.clientWidth,ft=Math.max(21,Math.min(30,W/30));
+ sc.style.setProperty('--ft',ft+'px');sc.classList.toggle('day',st.time==='day');
+ const m=MAT[st.mat],fl=$('#light-front');
+ fl.disabled=!!m.m; // solid metal faces cannot be lit from the front
+ if(m.m&&st.light==='front'){st.light='halo';$('#light-halo').checked=true}
+ const txt=$('#name').value.trim()||'Your name',F=FONT[st.font];
+ ctx.font=F.c;const cap=ctx.measureText('H').actualBoundingBoxAscent/100||.7,w=ctx.measureText(txt).width/100;
+ const want=+$('#size').value,room=Math.min(26,(W-36)/ft);
+ const inches=Math.min(want,Math.max(1,Math.floor(room*12*cap/(w+.16))));
+ const em=inches/12/cap,px=em*ft,wide=em*w;
+ const s=$('#sign');s.style.font=F.c.replace('100px',px+'px/1.25');s.style.setProperty('--face',m.f.startsWith('#')?`linear-gradient(${m.f},${m.f})`:m.f);s.style.setProperty('--edge',m.e);
+ s.querySelectorAll('span').forEach(x=>x.textContent=txt);
+ const d=Math.max(2,Math.round(px*.045)),sh=[];
+ for(let i=1;i<=d;i++)sh.push(`${i*.6}px ${i}px 0 ${m.e}`);
+ const k=st.time==='day'?.35:1,hex=a=>Math.round(a*k*255).toString(16).padStart(2,'0');
+ const g=m.g.length===4?'#ffffff':m.g;
+ if(st.light!=='none'){const a=st.light==='halo'?[1,.9,.6]:[.6,.45,.3];sh.push(`0 0 ${px*.1}px ${g+hex(a[0])}`,`0 0 ${px*.28}px ${g+hex(a[1])}`,`0 0 ${px*.7}px ${g+hex(a[2])}`)}
+ else sh.push(`${d*1.5}px ${d*2.5}px ${d*2}px #0007`);
+ s.querySelector('.back').style.textShadow=sh.join(',');
+ s.querySelector('.face').style.filter=st.time==='night'&&st.light!=='front'?`brightness(${st.light==='halo'?.8:.55})`:'';
+ $('#sizeOut').textContent=inches+' in';
+ const desc=`${m.n} letters, ${LIGHT[st.light].n.toLowerCase()}, ${F.n.toLowerCase()} lettering, ${inches} in high and about ${feet(wide)} wide`;
+ brief=`Sign name: ${txt}\n${desc}.`;
+ $('#spec').textContent=`${desc}. Reads best from up to about ${inches*10} ft away.`+(inches<want?' That is the largest that fits this wall.':'');
+ $('#scene').setAttribute('aria-label',`Shopfront preview: ${txt}. ${desc}`);
+};
+$('#name').addEventListener('input',draw);$('#size').addEventListener('input',draw);
+const ro=new ResizeObserver(draw);ro.observe($('#scene'));
+if(document.fonts){Promise.all(Object.values(FONT).map(f=>document.fonts.load(f.c))).then(draw,draw)}
+$('#use').addEventListener('click',()=>{$('#what').value='Shop or office sign';$('#msg').value=brief+'\nLocation: \nNeeded by: '});
+
+document.querySelectorAll('[data-p]').forEach(el=>{el.innerHTML=el.dataset.p.split(';').map(p=>{const [f,c]=p.split('|');return `<button type="button" data-f="${f}" data-c="${c}"><img src="images/${f}.webp" alt="${c}" loading="lazy"><span>${c}</span></button>`}).join('')});
+const box=$('#box');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){const i=box.querySelector('img');i.src=`images/${b.dataset.f}.webp`;i.alt=b.dataset.c;box.querySelector('span').textContent=b.dataset.c;box.showModal()}else if(e.target===box||e.target.closest('dialog button'))box.close()});
+
+$('#quote').addEventListener('submit',e=>{e.preventDefault();
+ const t=`Hello UniSource, I am ${$('#who').value.trim()}.\nI need: ${$('#what').value}\n\n${$('#msg').value.trim()}`;
+ if(e.submitter&&e.submitter.value==='mail')location.href=`mailto:info@unisourcemediaworks.com?subject=${encodeURIComponent('Quote: '+$('#what').value)}&body=${encodeURIComponent(t)}`;
+ else window.open('https://wa.me/919704711981?text='+encodeURIComponent(t),'_blank','noopener')});
+// enough copies to fill any screen: the two halves are identical, so the loop has no jump
+{const tr=$('.track'),ul=tr.querySelector('ul');for(let i=0;i<3;i++){const c=ul.cloneNode(true);c.setAttribute('aria-hidden','true');tr.append(c)}
+$('#pause').addEventListener('click',e=>{const on=$('.logos').classList.toggle('paused');e.target.setAttribute('aria-pressed',on);e.target.textContent=on?'Play':'Pause'})}
+$('#yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
